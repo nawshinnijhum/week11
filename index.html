@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Pedometer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Mobile Pedometer</h1>
+        </header>
+        
+        <section class="stats">
+            <div class="stat-box">
+                <h2>Steps</h2>
+                <p id="stepCount">0</p>
+            </div>
+            <div class="stat-box">
+                <h2>Distance</h2>
+                <p id="distance">0.00 km</p>
+            </div>
+        </section>
+
+        <section class="location-weather">
+            <div class="stat-box">
+                <h2>Location</h2>
+                <p id="location">Waiting for permission...</p>
+            </div>
+            <div class="stat-box">
+                <h2>Weather</h2>
+                <p id="weather">Loading...</p>
+            </div>
+        </section>
+
+        <div class="permissions" id="permissions">
+            <p>This app requires access to:</p>
+            <ul>
+                <li>Motion sensors (for step counting)</li>
+                <li>Location (for weather and position)</li>
+            </ul>
+            <button id="startButton">Start Tracking</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
